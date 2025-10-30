@@ -1,0 +1,5 @@
+Durante o desenvolvimento do projeto de extensão da disciplina de Desenvolvimento Web, o principal desafio foi compreender na prática como funciona a criação de uma aplicação web simples, mas completa — desde o formulário até a exibição dos resultados. Como foi meu primeiro contato com um projeto desse tipo, tive certa dificuldade em estruturar o código HTML e entender como o Bootstrap poderia ajudar na parte visual da página.
+
+Outro ponto desafiador foi fazer a lógica funcionar corretamente, ou seja, identificar o signo de acordo com a data de nascimento inserida pelo usuário. No início, tive que pesquisar bastante sobre como trabalhar com datas em JavaScript e como fazer a ligação entre uma página e outra para exibir as informações do signo.
+
+Também precisei aprender a organizar os arquivos do projeto, criar folhas de estilo personalizadas e integrar o Bootstrap de forma coerente para deixar o site mais apresentável. Apesar das dificuldades, o projeto foi uma ótima oportunidade para entender melhor o funcionamento de páginas web dinâmicas e ganhar mais confiança no uso das linguagens HTML, CSS e JavaScript.

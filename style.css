@@ -1,0 +1,60 @@
+html,
+body {
+  height: 100%;
+}
+
+body {
+  background-color: #f5f5f5; 
+}
+
+.form-container {
+  max-width: 400px;
+  margin: auto;
+}
+
+/* Estilo para a "caixa branca" do formulário (Figura 1 e Erro) */
+.form-box {
+  background-color: #ffffff;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  text-align: center; /* Centra o H1 */
+}
+
+/* Nova classe para limitar a largura do grupo input/button */
+.form-content {
+    max-width: 300px; /* Largura aproximada da imagem */
+    margin: 0 auto; /* Centra este bloco dentro do .form-box */
+}
+
+/* Regra específica para o label dentro do .form-content */
+.form-content label {
+    text-align: center; /* Centra o texto "Data de nascimento" */
+    display: block; /* Garante que o label ocupe a linha */
+    margin-bottom: 0.5rem;
+}
+
+
+/* --- Estilos da página de Resultado (Permanecem os mesmos) --- */
+
+.result-box {
+  background: linear-gradient(135deg, #6a5acd, #8a2be2);
+  color: white;
+  padding: 3rem 1.5rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.signo-title {
+  font-size: 3.5rem;
+  font-weight: 300;
+  margin-bottom: 1rem;
+}
+
+.signo-description {
+  font-size: 1.1rem;
+  letter-spacing: 0.1em;
+  opacity: 0.8;
+  font-style: italic;
+}
